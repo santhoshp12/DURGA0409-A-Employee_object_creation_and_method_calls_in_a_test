@@ -1,6 +1,6 @@
 ## DURGA0409-A-Employee_object_creation_and_method_calls_in_a_test
-## REG NUM :
-## NAME :
+## REG NUM : 212226370004
+## NAME : SANTHOSH P
 ## EXPERIMENT –6 Design a SystemVerilog class Employee and demonstrate its usage through object creation and method calls in a testbench.
  ## Aim
 To design a SystemVerilog class named Employee with data members and methods, and verify the usage of class through object creation, method calling, salary modification, and bonus calculation using EDA Playground.
@@ -88,6 +88,7 @@ endmodule
 ```
 
 ## Output
+<img width="940" height="472" alt="image" src="https://github.com/user-attachments/assets/8bd2a3ca-4d96-44bc-84f0-90324d6f2d61" />
 
 ## Result
 
